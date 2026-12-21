@@ -17,22 +17,10 @@ jobs:
         run: make lint
 
   pytest:
+    runs-on: ubuntu-24.04
     strategy:
       matrix:
-        include:
-          - python-version: '3.8'
-            os: ubuntu-24.04
-          - python-version: '3.9'
-            os: ubuntu-24.04
-          - python-version: '3.10'
-            os: ubuntu-latest
-          - python-version: '3.11'
-            os: ubuntu-latest
-          - python-version: '3.12'
-            os: ubuntu-latest
-          - python-version: '3.13'
-            os: ubuntu-latest
-    runs-on: ${{ matrix.os }}
+        python-version: ['3.8', '3.9', '3.10', '3.11', '3.12', '3.13']
     steps:
     - uses: actions/checkout@v4
     - name: Set up Python ${{ matrix.python-version }}
