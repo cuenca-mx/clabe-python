@@ -32,6 +32,13 @@ def test_get_bank_name():
         get_bank_name('989')
 
 
+def test_get_bank_name_banxico_additions():
+    assert get_bank_name('170') == 'Revolut Bank'
+    assert get_bank_name('660') == 'Altor'
+    assert BANKS['170'] == '40170'
+    assert BANKS['660'] == '90660'
+
+
 def test_generate_new_clabes():
     num_clabes = 10
     prefix = '64618000011'

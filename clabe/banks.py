@@ -97,6 +97,8 @@ BANKS = {
     '721': '90721',
     '727': '90727',
     '738': '90738',
+    '170': '40170',
+    '660': '90660',
 }
 
 
@@ -107,6 +109,7 @@ BANK_NAMES = {
     '40133': 'Actinver',
     '40062': 'Afirme',
     '90721': 'Albo',
+    '90660': 'Altor',
     '90706': 'Arcus Fi',
     '90659': 'Asp Integra Opc',
     '40128': 'Autofin',
@@ -186,6 +189,7 @@ BANK_NAMES = {
     '90732': 'Peibo',
     '90714': 'PPBALANCEMX',
     '90620': 'Profuturo',
+    '40170': 'Revolut Bank',
     '40156': 'Sabadell',
     '40014': 'Santander',
     '40044': 'Scotiabank',
