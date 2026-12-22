@@ -99,6 +99,7 @@ BANKS = {
     '738': '90738',
     '170': '40170',
     '660': '90660',
+    '169': '40169',
 }
 
 
@@ -144,6 +145,7 @@ BANK_NAMES = {
     '90631': 'CI Bolsa',
     '90901': 'Cls',
     '90903': 'CoDi Valida',
+    '90703': 'Cobre',
     '40130': 'Compartamos',
     '40140': 'Consubanco',
     '90725': 'COOPDESARROLLO',
@@ -185,6 +187,7 @@ BANK_NAMES = {
     '37135': 'Nafin',
     '40638': 'NUBANK',
     '90710': 'NVIO',
+    '40169': 'Openbank',
     '40148': 'Pagatodo',
     '90732': 'Peibo',
     '90714': 'PPBALANCEMX',
@@ -197,7 +200,6 @@ BANK_NAMES = {
     '90728': 'Spin by OXXO',
     '90646': 'STP',
     '90730': 'Swap',
-    '90703': 'Tesored',
     '90684': 'Transfer',
     '90727': 'Transfer directo',
     '40138': 'Uala',

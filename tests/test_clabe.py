@@ -39,6 +39,13 @@ def test_get_bank_name_banxico_additions():
     assert BANKS['660'] == '90660'
 
 
+def test_get_bank_name_cobre_and_openbank():
+    assert get_bank_name('703') == 'Cobre'
+    assert get_bank_name('169') == 'Openbank'
+    assert BANKS['703'] == '90703'
+    assert BANKS['169'] == '40169'
+
+
 def test_generate_new_clabes():
     num_clabes = 10
     prefix = '64618000011'
